@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">Productive Dashboard</h2>
+
+      <nav>
+        <button class="filter-btn active">All Tasks</button>
+        <button class="filter-btn">Completed</button>
+        <button class="filter-btn">Pending</button>
+      </nav>
+    </aside>
+
+    <!-- main content -->
+    <main class="main">
+
+      <header class="header">
+        <h1 id="greeting-text">Good Morning 👋</h1>
+        <p id="date"></p>
+      </header>
+
+
+      <form class="task-input">
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+        <button id="addTaskBtn" type="submit">Add</button>
+      </form>
+
+    
+      <section class="task-list" id="taskList">
+        <!-- JS will render tasks here -->
+      </section>
+
+    </main>
+
+
+    <aside class="widgets">
+
+      <!-- Timer -->
+      <div class="card timer">
+        <h3>Pomodoro Timer</h3>
+        <h2 id="time">25:00</h2>
+
+        <div class="timer-controls">
+          <button id="start">Start</button>
+          <button id="pause">Pause</button>
+          <button id="reset">Reset</button>
+        </div>
+      </div>
+
+   
+      <div class="card quote">
+        <h3>Quote</h3>
+        <p id="quote-text">"Stay consistent, results will follow."</p>
+      </div>
+
+    </aside>
+
+  </div>
+
+</body>
+</html>
